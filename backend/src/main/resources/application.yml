@@ -12,3 +12,7 @@ spring:
 
   jpa:
     open-in-view: false
+
+jwt:
+  access-token-expiration: 30m
+  refresh-token-expiration: 14d
