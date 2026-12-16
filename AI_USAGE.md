@@ -15,3 +15,4 @@
 
 ## 지침 파일
 - #1 (2026-12-16) `.claude/CLAUDE.md`, `.claude/prds/PRD.md`, `.claude/skills/create-pr/SKILL.md`, `.claude/skills/sync-issue/SKILL.md`, `backend/.claude/CLAUDE.md` (first commit 에 포함)
+- #5 (2026-12-16) `.claude/CLAUDE.md` 에 5장 코드 정렬 규칙 추가: PR 생성 전 `Ctrl+Alt+L`, `Ctrl+Alt+O` 실행
