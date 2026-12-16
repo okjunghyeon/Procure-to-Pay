@@ -1,0 +1,15 @@
+# 테스트 전용 설정. classpath:/config/application.yml 은 main 의 application.yml 보다 우선 적용된다.
+# MySQL 을 쓰는 dev 프로필 대신 test 프로필로 실행하고, H2 메모리 DB 를 쓴다.
+spring:
+  profiles:
+    active: test
+
+  datasource:
+    url: jdbc:h2:mem:procurement_db;MODE=MySQL;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
