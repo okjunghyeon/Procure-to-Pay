@@ -1,1 +1,8 @@
 rootProject.name = 'Procure-to-Pay'
+
+include 'common-web'
+project(':common-web').projectDir = file('common/common-web')
+
+include 'member-service'
+include 'request-service'
+include 'procurement-service'
