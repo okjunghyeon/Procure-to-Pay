@@ -5,6 +5,7 @@
 - #4 (2026-12-16) 공통 응답 모델(BaseEntity, BaseResponse, PageResponse, ErrorDetail, ResponseCodeAdvice)과 전역 예외 처리(ErrorCode, CustomException, GlobalExceptionHandler) 구현·테스트, 커밋·PR 생성
 - #5 (2026-12-16) 사내·협력사 로그인 분리, JWT Access·Refresh 발급·재발급(rotation), 인증 필터·401/403 응답 구현·테스트, 커밋·PR 생성
 - #5 (2026-12-17) PRD 범위 축소(P0만 유지, 결재 고정 규칙·상위 결재자 체인), `MSA_DESIGN.md` 작성(서비스·이벤트·내부 API·Gateway·JWT 규격), 백엔드 개발 가이드를 MSA 기준으로 수정, 작업 단위별 커밋
+- #6 (2026-12-17) Gradle 멀티 모듈 전환(common-web, member·request·procurement-service), 공통 코드 common-web 분리, 인증 코드 member-service 이동, request·procurement 골격(yml·actuator·헬스체크 테스트), 서비스별 Dockerfile, CI 리포트 경로 수정, 작업 단위별 커밋
 
 ## 직접 한 작업
 - #1 (2026-12-16) 백엔드 기초 설정 작성: `build.gradle` 의존성 정리, `application.yml`·`application-dev.yml`·`application-secret.yml.example`, `banner.txt`, `.gitignore`, `backend/infra/.gitignore`

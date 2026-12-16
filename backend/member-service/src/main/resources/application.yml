@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: member-service
+    version: 1.0
+
+  profiles:
+    active: dev
+    include: secret
+
+  jpa:
+    open-in-view: false
+
+jwt:
+  access-token-expiration: 30m
+  refresh-token-expiration: 14d

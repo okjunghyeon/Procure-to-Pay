@@ -1,0 +1,23 @@
+plugins {
+    id 'org.springframework.boot'
+}
+
+dependencies {
+    // common
+    implementation project(':common-web')
+
+    // actuator
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+    // db
+    runtimeOnly 'com.mysql:mysql-connector-j'
+
+    // test
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    testRuntimeOnly 'com.h2database:h2'
+}
+
+// Dockerfile 이 build/libs 의 실행 jar 하나만 복사하도록 plain jar 를 만들지 않는다.
+tasks.named('jar') {
+    enabled = false
+}
