@@ -1,6 +1,6 @@
 # MSA 설계
 
-> 구현 범위는 `PRD.md`, 일반 원칙은 `MSA_ARCHITECTURE_GUIDE.md`, 코드 작성 규칙은 `backend/.claude/CLAUDE.md` 를 따른다.
+> 구현 범위는 `PRD.md`, 코드 작성 규칙은 `backend/.claude/CLAUDE.md` 를 따른다.
 > 이 문서는 서비스 경계와 서비스 간 규격(이벤트, 내부 API, Gateway, JWT)을 정한다. 규격을 바꾸면 이 문서를 먼저 고친다.
 
 ## 1. 서비스
