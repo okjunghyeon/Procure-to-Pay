@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: Procure-to-Pay
+    version: 1.0
+
+  profiles:
+    active: dev
+    include: secret
