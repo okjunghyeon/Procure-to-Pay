@@ -19,4 +19,4 @@
 ## 지침 파일
 - #1 (2026-12-16) `.claude/CLAUDE.md`, `.claude/prds/PRD.md`, `.claude/skills/create-pr/SKILL.md`, `.claude/skills/sync-issue/SKILL.md`, `backend/.claude/CLAUDE.md` (first commit 에 포함)
 - #5 (2026-12-16) `.claude/CLAUDE.md` 에 5장 코드 정렬 규칙 추가: PR 생성 전 `Ctrl+Alt+L`, `Ctrl+Alt+O` 실행
-- #5 (2026-12-17) `.claude/prds/PRD.md` 범위 축소, `.claude/prds/MSA_DESIGN.md`·`.claude/prds/MSA_ARCHITECTURE_GUIDE.md` 추가, `backend/.claude/CLAUDE.md` MSA 기준 수정·12장 추가
+- #5 (2026-12-17) `.claude/prds/PRD.md` 범위 축소, `.claude/prds/MSA_DESIGN.md` 추가, `backend/.claude/CLAUDE.md` MSA 기준 수정·12장 추가. `.claude/prds/MSA_ARCHITECTURE_GUIDE.md` 는 추가했다가 사용자 결정으로 제거 (규격은 `MSA_DESIGN.md` 로 일원화)
