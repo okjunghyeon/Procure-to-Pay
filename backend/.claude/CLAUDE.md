@@ -82,7 +82,7 @@ Spring Boot + Spring Data JPA 백엔드의 도메인 단위 코드 작성 규칙
 - `spring.jpa.open-in-view` 는 `false` 로 고정한다. Service 밖에서 지연 로딩에 의존하지 않는다.
 
 ## 5. Entity
-
+~~~~
 - `@Entity @Getter @NoArgsConstructor(access = AccessLevel.PROTECTED)` + `BaseEntity` 상속.
 - `@Setter` 금지. 생성은 생성자 위 `@Builder`, 기본값은 생성자에서 세팅한다.
 - `@Enumerated(EnumType.STRING)` 만 사용하고 컬럼명은 `@Column(name = "snake_case")` 로 명시한다.
